@@ -1,0 +1,53 @@
+.homePage {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 25.8125rem); /* 2 hàng cố định */
+  gap: 0.625rem;
+  height: calc(2 * 25.8125rem + 1.5rem);
+  max-height: calc(2 * 25.8125rem + 2rem);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  padding: 0.625rem 0;
+  box-sizing: border-box;
+}
+.homePage::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card Elements */
+.cardImg {
+  width: 14.0894rem; /* 225.43px */
+  height: 14.1288rem; /* 226.06px */
+  object-fit: cover;
+  margin-top: 0.9375rem;
+}
+
+/* Đảm bảo mỗi card luôn cao đúng 25.8125rem, không co nhỏ lại */
+.homePage > * {
+  height: 25.8125rem;
+  min-height: 25.8125rem;
+  max-height: 25.8125rem;
+}
+
+.cardTitle {
+  margin-top: 0;
+  font-size: 3.125rem; /* 50px */
+  font-weight: 700;
+  color: var(--primary-blue);
+  text-transform: uppercase;
+}
+
+.cardDesc {
+  margin-top: 2rem;
+  font-size: 1.875rem; /* 30px */
+  background: linear-gradient(to bottom, #fff, #000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  text-transform: uppercase;
+}

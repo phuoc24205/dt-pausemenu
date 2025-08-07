@@ -1,0 +1,92 @@
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 714px;
+  height: 451.5px;
+  display: flex;
+  backdrop-filter: blur(5px);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+.modalBgBlur {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(8px);
+  z-index: 0;
+  pointer-events: none;
+}
+.modalContent {
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.modalTitle {
+  display: inline-block;
+  line-height: 2;
+  font-size: 2.8125rem;
+  font-weight: bold;
+  margin-bottom: 1.25rem;
+  text-align: center;
+  text-transform: uppercase;
+  background: linear-gradient(to bottom, #fff 30%, #080707 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  overflow: visible;
+}
+
+.modalBody {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.modalButtons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.cancelBtn {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  width: 49px;
+  height: 29px;
+  transition: all 0.3s ease;
+}
+
+.confirmBtn {
+  width: 282.2px;
+  height: 69px;
+  transition: all 0.3s ease;
+}
+
+.confirmBtn:hover {
+  transform: translateY(-2px);
+}
+
+.cancelBtn:hover {
+  transform: scale(1.05);
+}
+.modalContent p {
+  color: #84d2ff;
+  font-size: 3.125rem;
+  position: relative;
+  top: -3.5rem;
+}
+.modalContent img {
+  max-width: 325px;
+  max-height: 127px;
+  position: relative;
+  bottom: 20px;
+  margin: auto;
+}

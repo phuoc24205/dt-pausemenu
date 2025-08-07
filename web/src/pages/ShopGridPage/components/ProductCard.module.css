@@ -1,0 +1,35 @@
+.productCard {
+  width: 100%;
+  height: 100%;
+}
+.productTitle {
+  color: #32b0ee;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  margin-top: 1rem;
+}
+.productImage {
+  width: 100%;
+  height: 7rem;
+  object-fit: contain;
+  border-radius: 0.5rem;
+}
+.productPrice {
+  color: #32b0ee;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding-right: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  justify-content: flex-end;
+  width: 100%;
+  margin-right: 2rem;
+  margin-bottom: 1rem;
+}
+.productPrice img {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
